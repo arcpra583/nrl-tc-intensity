@@ -1,0 +1,7 @@
+numpy
+s3fs
+h5netcdf
+h5py
+netCDF4
+torch
+matplotlib
